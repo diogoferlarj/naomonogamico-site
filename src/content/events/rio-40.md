@@ -9,7 +9,7 @@ state: RJ
 venue: Rio de Janeiro
 address: Estrada do NM
 organizer: Lope
-summary: Salvara
+summary: Evento teste.
 url: ''
 instagram: ''
 price: ''
