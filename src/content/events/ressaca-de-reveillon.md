@@ -1,7 +1,7 @@
 ---
 title: Ressaca de Réveillon
-start: 2026-01-01T14:00:00-03:00
-end: 2026-01-01T23:00:00-03:00
+start: 2027-01-01T14:00:00-03:00
+end: 2027-01-01T23:00:00-03:00
 category: festas
 online: false
 city: Rio de Janeiro
