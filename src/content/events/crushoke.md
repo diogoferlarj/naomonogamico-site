@@ -9,7 +9,7 @@ state: RJ
 venue: Calabouço Rock Bar
 address: Rua Felipe Camarão, 130
 organizer: Produção
-summary: O Crushokê é o karaokê mais amorzinho da cidade. A quase 10 anos como ponto de encontro da galera não mono 💖 Toda quinta no Calabouço, mas excepcionalmente o primeiro do ano será domingo!
+summary: O Crushokê é o karaokê mais amorzinho da cidade. A quase 10 anos como ponto de encontro da galera não mono 💖 Toda quinta no Calabouço, mas excepcionalmente o primeiro do ano será domingo!!
 url: https://linktr.ee/crushokekaraoke
 instagram: https://www.instagram.com/crushoke
 price: ''
