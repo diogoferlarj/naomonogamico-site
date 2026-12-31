@@ -19,4 +19,4 @@ draft: false
 example: false
 ---
 
-O Crushokê é o karaokê mais amorzinho da cidade. A quase 10 anos como ponto de encontro da galera não mono 💖 Toda quinta no Calabouço, mas excepcionalmente o primeiro do ano será domingo!
+O Crushokê é o karaokê mais amorzinho da cidade. A quase 10 anos como ponto de encontro da galera não mono 💖 Toda quinta no Calabouço, mas excepcionalmente o primeiro do ano será domingo!!
