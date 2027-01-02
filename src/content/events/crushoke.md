@@ -1,7 +1,7 @@
 ---
 title: Crushoke
 start: 2027-01-03T17:00:00-03:00
-end: 2027-01-02T00:00:00-03:00
+end: 2027-01-04T00:00:00-03:00
 category: festas
 online: false
 city: Rio de Janeiro
